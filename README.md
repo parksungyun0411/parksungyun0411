@@ -46,7 +46,7 @@
     <td width="50%" valign="top">
       <a href="https://github.com/parksungyun0411/airgap-egress-audit"><img src="assets/airgap-egress-audit-arch.png" alt="폐쇄망 외부 호출 감사 구성"></a>
       <h3><a href="https://github.com/parksungyun0411/airgap-egress-audit">폐쇄망 반입 후 외부 호출 감사</a></h3>
-      egress를 막은 쿠버네티스 네임스페이스에 한국어 소형 LLM과 RAG 스택을 설치하고, 설치·기동·첫 요청·유휴 단계의 외부 호출 시도를 패킷으로 기록했습니다.<br>허용 목록 밖 호출이 있으면 실패하는 회귀 게이트를 만들어, 완화 전 6개 항목이 완화 설정 뒤 0건이 되는 것을 확인했습니다(push CI는 커밋한 감사 기록을 다시 검사).<br><br>
+      egress 기본 거부 정책을 건 쿠버네티스 네임스페이스에 한국어 소형 LLM과 RAG 스택을 설치하고, 설치·기동·첫 요청·유휴 단계의 외부 호출 시도를 패킷으로 기록했습니다.<br>허용 목록 밖 호출이 있으면 실패하는 회귀 게이트를 만들어, 완화 전 6개 항목이 완화 설정 뒤 0건이 되는 것을 확인했습니다(push CI는 커밋한 감사 기록을 다시 검사).<br><br>
       <a href="https://github.com/parksungyun0411/airgap-egress-audit"><b>저장소</b></a> · <a href="https://parksungyun0411.github.io/projects/airgap-egress-audit/">프로젝트 상세</a><br>
       <sub>Kubernetes (kind) · NetworkPolicy · tcpdump · llama.cpp · Qdrant</sub>
     </td>
