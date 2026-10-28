@@ -37,7 +37,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/parksungyun0411/jeju-emotion-analysis"><img src="assets/jeju-emotion-leakage.svg" alt="재검증 결과: 원 분할 test 행의 70%가 train에도 있는 문장, 문장 단위 재평가에서 macro-F1 0.84 → 0.52"></a>
+      <a href="https://github.com/parksungyun0411/jeju-emotion-analysis"><img src="assets/jeju-emotion-leakage.svg" alt="재검증 결과: 행 단위 분할 test 행의 70%가 train에도 있는 문장, 문장 단위 재평가에서 macro-F1 0.84 → 0.52"></a>
       <h3><a href="https://github.com/parksungyun0411/jeju-emotion-analysis">제주어 다중감정분류 · 결과 재검증</a></h3>
       4인 팀 졸업 프로젝트에서 기술 파트를 맡아 감정 라벨이 없는 제주어 문장에 GPT-4o 라벨링을 자동화하고 KR-BERT·KoELECTRA 인코더 앙상블을 만들었습니다.<br>졸업 후 결과를 다시 검증해 test 행의 70%가 train에도 있는 문장이었던 분할 누수와 코드 속 감정 이름 두 개가 뒤바뀐 것을 찾았습니다. 문장 단위로 다시 나눈 분할에서 재평가하니 앙상블 macro-F1이 0.84에서 0.52로 내려갔습니다.<br><br>
       <a href="https://github.com/parksungyun0411/jeju-emotion-analysis"><b>저장소</b></a> · <a href="https://parksungyun0411.github.io/notes/jeju-emotion-stepwise/">기술 노트</a><br>
