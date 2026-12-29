@@ -122,7 +122,7 @@ AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 �
 | --- | :---: | --- |
 | 2025.09 – 2025.12 | 졸업 프로젝트 | [제주어 다중감정분류 · 라벨링 자동화와 누수 재검증](https://github.com/parksungyun0411/jeju-emotion-analysis): 4인 팀, 기술 파트(GPT-4o 라벨링 자동화, 인코더 앙상블) 담당. 졸업 후 재검증으로 분할 누수를 찾아 문장 단위로 재평가(앙상블 macro-F1 0.84 → 0.52) |
 | 2024.03 – 2024.05 | 네트워크 프로그래밍 | [라이어 게임 · Java 소켓 멀티플레이어](https://github.com/parksungyun0411/liar-game): 3인 팀, 서버 멀티스레드·게임 로직 담당 |
-| 2020 – 2025 | 여러 과목 | [학부 과제 코드 모음](https://github.com/parksungyun0411/university-coursework): 자료구조·알고리즘·DB 내부 구조·시스템 프로그래밍·통계전산·회귀·비모수·다변량 |
+| 2020 – 2025 | 여러 과목 | [학부 과제 코드 모음](https://github.com/parksungyun0411/university-coursework): 자료구조·알고리즘·DB 내부 구조·시스템 프로그래밍·통계전산·회귀·비모수·다변량. 과제와 별개로 2026년에 새로 만든 [B+Tree 저장 엔진](https://github.com/parksungyun0411/university-coursework/tree/main/2-2-database-advanced)(C++17, WAL 복구·동시성, 테스트 31개 항목)도 있음 |
 
 ## 🎓 학력
 
