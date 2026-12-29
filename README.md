@@ -4,6 +4,9 @@
 
 ### 데이터가 들어와서 쓰이기까지의 길을 만들고, 그 길이 어디서 끊기는지 먼저 찾는 엔지니어입니다.
 
+데이콘에서 서비스 기획, 풀스택 개발, QA를 함께 합니다.<br>
+Python · FastAPI · LangChain · PyTorch · RAG 평가 · PostgreSQL · React
+
 <a href="https://parksungyun0411.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-parksungyun0411.github.io-2563EB?style=for-the-badge"></a>
 
 <a href="mailto:psyreo@naver.com"><img alt="Email" src="https://img.shields.io/badge/Email-psyreo%40naver.com-5B6770"></a>
@@ -61,19 +64,19 @@
 
 **운영·개발 파트 · 서비스 기획 · 풀스택 개발 · QA** · `2026.04 – 현재`
 
-AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 운영에 반영하고, 인수한 공공기관 납품 플랫폼 운영과 플랫폼 전반의 주간 QA, 경진대회 현장 운영 보조를 함께 합니다.
+AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 운영에 반영하고, 인수한 공공기관 납품 플랫폼 운영과 플랫폼 전반의 주간 QA, 경진대회 현장 운영 보조, 외부 주최 대회 세팅 안내를 함께 합니다.
 
 #### ▎개발
 
 | 프로젝트 | 기간 | 발주·주관 | 내용 |
 | --- | --- | --- | --- |
-| **교통사고 위험 예측 AI 플랫폼 개발·배포** | 2026.09&nbsp;–&nbsp;현재 | NIA 정책 수립 지원 데이터 분석 사업 (공공기관 주관) | 인수 후 운영·유지보수. 인수인계 패키지를 분석해 코드 구조를 파악하고 보류 목록 71건의 우선순위를 정함. 발주기관 재요청에 대응해 화면마다 달랐던 대표 검사 선정을 한 곳으로 모으고 380명·5,000명 규모 독립 계산과 대조한 뒤 v9.4.0 배포본 빌드. 운영하며 다루는 구조: 경진대회 모델 앙상블, 엑셀 전 시트 적재, 망분리 PC용 오프라인 설치·롤백 |
+| **교통사고 위험 예측 AI 플랫폼 개발·배포** | 2026.09&nbsp;–&nbsp;현재 | NIA 정책 수립 지원 데이터 분석 사업 (공공기관 주관) | 인수 후 운영·유지보수. 인수인계 패키지를 분석해 코드 구조를 파악하고 보류 목록 71건의 우선순위를 정함. 발주기관 재요청에 대응해 화면마다 달랐던 대표 검사 선정을 한 곳으로 모으고 380명·5,000명 규모 독립 계산과 대조한 뒤 v9.4.0 배포본 빌드. 12월 수정 요청은 요청받은 부분으로 범위를 정해 고치게 하고, 여러 번 재검증을 지시한 뒤 수정 버전 전달. 운영하며 다루는 구조: 경진대회 모델 앙상블, 엑셀 전 시트 적재, 망분리 PC용 오프라인 설치·롤백 |
 | **해커톤 평가 설정 재설계** | 2026.04 | 자사 플랫폼 | 기존 제출·평가 단계 구조 위에서 평가일정·평가설정·공개설정을 나누는 기획서를 먼저 쓰고 그 구조대로 구현(동료 리뷰 수정을 거쳐 머지). 분리된 단계 구조에서 설정·가중치를 평가 단계에서 읽도록 고쳐 운영에 반영 |
-| **ELO 대중평가 설계·감사·신뢰도 검증** | 2026.04&nbsp;–&nbsp;2026.09 | 자사 플랫폼 | 채널별 정규화 룰 설계(구현은 동료), 결함 감사와 수정, 실제 투표 처리 코드와 대조한 합성 데이터 시뮬레이션으로 순위를 믿을 수 있는 비교 횟수 산출(제출물당 평균 20회), 호혜 게이트·아레나 재설계 구현 후 운영 반영 |
+| **ELO 대중평가 설계·감사·신뢰도 검증** | 2026.04&nbsp;–&nbsp;2026.11 | 자사 플랫폼 | 채널별 정규화 룰 설계(구현은 동료), 결함 감사와 수정, 실제 투표 처리 코드와 대조한 합성 데이터 시뮬레이션으로 순위를 믿을 수 있는 비교 횟수 산출(제출물당 평균 20회), 호혜 게이트·아레나 재설계 구현 후 운영 반영. 11월에는 실제로 운영한 대회만 남겨 순위 신뢰도를 실측으로 다시 재게 함 |
 
 #### ▎QA · 운영
 
-플랫폼 주간 QA(약 14주 동안 QA 티켓 최소 84건)와 QA 준비 자동화, 대학 연합 경진대회 본선 현장 운영 보조, 공공기관 경진대회 온라인 설명회 발표를 맡습니다.
+플랫폼 주간 QA(약 14주 동안 QA 티켓 최소 84건)와 QA 준비 자동화, 대학 연합 경진대회 본선 현장 운영 보조, 공공기관 경진대회 온라인 설명회 발표를 맡습니다. 외부 주최 측이 데이콘 플랫폼에서 여는 해커톤에는 설정 가이드와 안내 메일을 보내 세팅을 돕고, 고객사 행사에서는 현장 운영과 플랫폼 기술 지원을 했습니다.
 
 ### 자빅스
 
@@ -93,9 +96,9 @@ AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 �
 | 서빙 · 인프라 | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![AWS](https://img.shields.io/badge/AWS_EC2-FF9900?logo=amazonwebservices&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white) |
 | 웹 · 테스트 | ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white) |
 
-## 🧪 개인 프로젝트 (2026.10 · 공개 데이터)
+## 🧪 개인 프로젝트 (2026.10 – 현재 · 공개 데이터)
 
-데이콘에서 일하며 생긴 질문과, 지원하는 직무 공고가 요구하는 기술(RAG, 평가, 에이전트·MCP, 파인튜닝·서빙, 쿠버네티스, 폐쇄망)마다 하나씩 주제를 골랐습니다. 회사의 코드와 데이터는 쓰지 않았습니다. 측정 수치는 각 저장소 `reports/`의 리포트에서, 설계 수치(설정 수·시나리오 수 등)는 각 저장소 README와 코드에서 옮겼습니다. 실험을 돌리는 중이라 아직 결과가 없는 저장소는 "진행 중"으로 표시하고 결과 칸에 "측정 중"이라고 적었습니다.
+데이콘에서 일하며 생긴 질문과 RAG, 평가, 에이전트·MCP, 파인튜닝·서빙, 쿠버네티스, 폐쇄망에서 주제를 골랐습니다. 회사의 코드와 데이터는 쓰지 않았습니다. 측정 수치는 각 저장소 `reports/`의 리포트에서, 설계 수치(설정 수·시나리오 수 등)는 각 저장소 README와 코드에서 옮겼습니다. 실험이 끝나지 않은 저장소는 질문 뒤에 "진행 중"으로 표시했습니다.
 
 | 저장소 | 질문 | 핵심 수치 |
 | --- | --- | --- |
@@ -104,15 +107,18 @@ AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 �
 | [k-mcp-qa](https://github.com/parksungyun0411/k-mcp-qa) | 공공데이터 MCP 서버 10개를 같은 시험으로 돌리면 무엇이 보이는가 | 서버 10개(+변형 1) · 분류 20종 중 서버 코드에서 9종 관찰 |
 | [ko-judge-lora](https://github.com/parksungyun0411/ko-judge-lora) | 사람 점수로 학습한 소형 평가자가 사람과 얼마나 맞는가, 4bit로 줄이면 무엇이 달라지는가 | 측정 완료(T4) · 평가자와 1점 이내 일치 0.874~0.885(평가자 간 0.838) · 31개 모델 순위 τ 0.874 · AWQ는 순위를 지키고 점수를 낮게 줌 |
 | [minwon-rag](https://github.com/parksungyun0411/minwon-rag) | 시민이 실제로 쓴 민원 질의에서 BM25, dense, 하이브리드, 리랭커 검색은 얼마나 다른가 | 측정 완료(T4) · 민원 16,715건, 실제 질의 150건 · hit@10은 7개 설정 모두 0.827~0.847로 설정 간 차이를 가려내지 못함 · 리랭커는 p95 지연 4.3초(하이브리드의 약 100배) |
-| [vendor-check-agent](https://github.com/parksungyun0411/vendor-check-agent) | 공공 API가 실패할 때 에이전트는 고정 파이프라인보다 얼마나 더 복구하고 얼마나 조용히 틀리는가 (진행 중) | 측정 중 · 10-26 키 발급 뒤 표본 100곳과 정답 생성, 실패 주입 실험을 여러 날에 나눠 실행 중 · MCP 서버, 실패 주입 프록시 6유형, 복구 전략 4종, LangGraph 에이전트 구현 |
+| [vendor-check-agent](https://github.com/parksungyun0411/vendor-check-agent) | 공공 API가 실패할 때 에이전트는 고정 파이프라인보다 얼마나 더 복구하고 얼마나 조용히 틀리는가 (진행 중) | 아직 결과 없음 · 표본 100곳과 정답을 만들고 10-27에 실패 주입 실험 시작, 11-12에 멈췄다가 12-29부터 이어서 실행 중 · MCP 서버, 실패 주입 프록시 6유형, 복구 전략 4종, LangGraph 에이전트 구현 |
 | [jeju-emotion-lora](https://github.com/parksungyun0411/jeju-emotion-lora) | LoRA 소형 LLM이 인코더 앙상블을 문장 단위로 다시 나눈 분할에서 따라잡는가, 양자화 뒤 건당 비용은 얼마인가 | 측정 완료(T4) · 가장 높은 LoRA와 앙상블의 macro-F1 차이(0.530 대 0.519)는 95% 구간이 0을 포함 · 처리량은 앙상블이 8.4배 |
-| [cpu-sllm-k8s](https://github.com/parksungyun0411/cpu-sllm-k8s) | GPU 없는 노드에서 CPU limit, 스레드 수, HPA가 소형 LLM 처리량을 얼마나 바꾸는가 | 측정 완료(로컬 kind) · CPU limit 1에서 스레드가 한도를 넘으면 처리량 하락(스레드 1→8: 28.16 → 7.10 tokens/s) · EKS(ECR·eksctl·OIDC) 배포 예정 |
+| [cpu-sllm-k8s](https://github.com/parksungyun0411/cpu-sllm-k8s) | GPU 없는 노드에서 CPU limit, 스레드 수, HPA가 소형 LLM 처리량을 얼마나 바꾸는가 | 측정 완료(로컬 kind) · CPU limit 1에서 스레드가 한도를 넘으면 처리량 하락(스레드 1→8: 28.16 → 7.10 tokens/s) · EKS 경로(ECR·eksctl·OIDC)는 작성만 하고 실행하지 않음 |
+| [assembly-rag-ci](https://github.com/parksungyun0411/assembly-rag-ci) | 바뀐 문서만 갱신한 검색 색인이 전체 재구축과 같은가, 평가 게이트는 망가진 변경을 얼마나 잡는가 | 측정 완료(로컬 CPU) · 국회 의안 표본 737건, 87일 재생 동안 매일 일치 · 변경 반영을 빼면 낡은 문서 52.2% · 심은 회귀 10개 중 5개 검출, 같은 커밋 20회 오탐 0 · 매일·매주 자동 갱신은 꺼 둠 |
+| [ko-char-throughput](https://github.com/parksungyun0411/ko-char-throughput) | 처리량을 토큰이 아니라 한국어 글자로 재면 모델 순위가 바뀌는가 | 모델 3종 측정 완료(T4) · RAG형 동시성 4·16·64에서 Qwen3-4B는 Midm-2.0-Mini의 tokens/s 1.02~1.04배, 글자/s 0.66~0.68배 · 7~8B 2종은 토큰 수만 셈 |
+| [kr-ownership-graphrag](https://github.com/parksungyun0411/kr-ownership-graphrag) | 기업집단 지분 질문에 그래프 검색, LLM 추출 그래프, vanilla RAG, Text2Cypher는 얼마나 맞히는가 (진행 중) | 네 방식 비교는 공정거래위원회 API를 아직 쓸 수 없어 결과 없음 · Qwen3-4B로 뽑은 지분 관계는 DART 대조 재현율 81.8%, 정밀도 36.0% |
 
 ## 📚 학부 프로젝트
 
 | 기간 | 과목 | 프로젝트 |
 | --- | :---: | --- |
-| 2025.09 – 2025.12 | 졸업 프로젝트 | [제주어 다중감정분류 · 라벨링 자동화부터 누수 재검증까지](https://github.com/parksungyun0411/jeju-emotion-analysis): 4인 팀, 기술 파트(GPT-4o 라벨링 자동화, 인코더 앙상블) 담당. 졸업 후 재검증으로 분할 누수를 찾아 문장 단위로 재평가(앙상블 macro-F1 0.84 → 0.52) |
+| 2025.09 – 2025.12 | 졸업 프로젝트 | [제주어 다중감정분류 · 라벨링 자동화와 누수 재검증](https://github.com/parksungyun0411/jeju-emotion-analysis): 4인 팀, 기술 파트(GPT-4o 라벨링 자동화, 인코더 앙상블) 담당. 졸업 후 재검증으로 분할 누수를 찾아 문장 단위로 재평가(앙상블 macro-F1 0.84 → 0.52) |
 | 2024.03 – 2024.05 | 네트워크 프로그래밍 | [라이어 게임 · Java 소켓 멀티플레이어](https://github.com/parksungyun0411/liar-game): 3인 팀, 서버 멀티스레드·게임 로직 담당 |
 | 2020 – 2025 | 여러 과목 | [학부 과제 코드 모음](https://github.com/parksungyun0411/university-coursework): 자료구조·알고리즘·DB 내부 구조·시스템 프로그래밍·통계전산·회귀·비모수·다변량 |
 
@@ -126,6 +132,7 @@ AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 �
 
 | 자격증 | 발급 기관 | 취득일 |
 | --- | --- | --- |
+| **AWS Certified AI Practitioner** | Amazon Web Services | 2026.11 |
 | **정보처리기사** | 한국산업인력공단 | 2025.12 |
 | **빅데이터분석기사** | 한국데이터산업진흥원 | 2025.12 |
 | **데이터분석 준전문가 (ADsP)** | 한국데이터산업진흥원 | 2025.06 |
