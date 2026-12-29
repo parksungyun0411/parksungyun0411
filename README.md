@@ -93,12 +93,12 @@ AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 �
 | --- | --- |
 | LLM · Agent | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C) ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?logo=openai&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-018BFF?logo=neo4j&logoColor=white) |
 | ML · 데이터 | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-2C5F2D) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1) |
-| 서빙 · 인프라 | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![AWS](https://img.shields.io/badge/AWS_EC2-FF9900?logo=amazonwebservices&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white) |
+| 서빙 · 인프라 | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white) |
 | 웹 · 테스트 | ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white) |
 
 ## 🧪 개인 프로젝트 (2026.10 – 현재 · 공개 데이터)
 
-데이콘에서 일하며 생긴 질문과 RAG, 평가, 에이전트·MCP, 파인튜닝·서빙, 쿠버네티스, 폐쇄망에서 주제를 골랐습니다. 회사의 코드와 데이터는 쓰지 않았습니다. 측정 수치는 각 저장소 `reports/`의 리포트에서, 설계 수치(설정 수·시나리오 수 등)는 각 저장소 README와 코드에서 옮겼습니다. 실험이 끝나지 않은 저장소는 질문 뒤에 "진행 중"으로 표시했습니다.
+주제는 RAG, 평가, 에이전트·MCP, 파인튜닝·서빙, 쿠버네티스, 폐쇄망이고, 데이콘에서 일하며 생긴 질문도 들어 있습니다. 회사의 코드와 데이터는 쓰지 않았습니다. 측정 수치는 각 저장소 `reports/`의 리포트에서, 설계 수치(설정 수·시나리오 수 등)는 각 저장소 README와 코드에서 옮겼습니다. 실험이 끝나지 않은 저장소는 질문 뒤에 "진행 중"으로 표시했습니다.
 
 | 저장소 | 질문 | 핵심 수치 |
 | --- | --- | --- |
@@ -107,12 +107,12 @@ AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 �
 | [k-mcp-qa](https://github.com/parksungyun0411/k-mcp-qa) | 공공데이터 MCP 서버 10개를 같은 시험으로 돌리면 무엇이 보이는가 | 서버 10개(+변형 1) · 분류 20종 중 서버 코드에서 9종 관찰 |
 | [ko-judge-lora](https://github.com/parksungyun0411/ko-judge-lora) | 사람 점수로 학습한 소형 평가자가 사람과 얼마나 맞는가, 4bit로 줄이면 무엇이 달라지는가 | 측정 완료(T4) · 평가자와 1점 이내 일치 0.874~0.885(평가자 간 0.838) · 31개 모델 순위 τ 0.874 · AWQ는 순위를 지키고 점수를 낮게 줌 |
 | [minwon-rag](https://github.com/parksungyun0411/minwon-rag) | 시민이 실제로 쓴 민원 질의에서 BM25, dense, 하이브리드, 리랭커 검색은 얼마나 다른가 | 측정 완료(T4) · 민원 16,715건, 실제 질의 150건 · hit@10은 7개 설정 모두 0.827~0.847로 설정 간 차이를 가려내지 못함 · 리랭커는 p95 지연 4.3초(하이브리드의 약 100배) |
-| [vendor-check-agent](https://github.com/parksungyun0411/vendor-check-agent) | 공공 API가 실패할 때 에이전트는 고정 파이프라인보다 얼마나 더 복구하고 얼마나 조용히 틀리는가 (진행 중) | 아직 결과 없음 · 표본 100곳과 정답을 만들고 10-27에 실패 주입 실험 시작, 11-12에 멈췄다가 12-29부터 이어서 실행 중 · MCP 서버, 실패 주입 프록시 6유형, 복구 전략 4종, LangGraph 에이전트 구현 |
+| [vendor-check-agent](https://github.com/parksungyun0411/vendor-check-agent) | 공공 API가 실패할 때 에이전트는 고정 파이프라인보다 얼마나 더 복구하고 얼마나 조용히 틀리는가 (진행 중) | 표본 100곳과 정답을 만들고 실패 주입 실험을 여러 날에 나눠 돌리는 중, 결과는 아직 없음 · MCP 서버, 실패 주입 프록시 6유형, 복구 전략 4종, LangGraph 에이전트 구현 |
 | [jeju-emotion-lora](https://github.com/parksungyun0411/jeju-emotion-lora) | LoRA 소형 LLM이 인코더 앙상블을 문장 단위로 다시 나눈 분할에서 따라잡는가, 양자화 뒤 건당 비용은 얼마인가 | 측정 완료(T4) · 가장 높은 LoRA와 앙상블의 macro-F1 차이(0.530 대 0.519)는 95% 구간이 0을 포함 · 처리량은 앙상블이 8.4배 |
 | [cpu-sllm-k8s](https://github.com/parksungyun0411/cpu-sllm-k8s) | GPU 없는 노드에서 CPU limit, 스레드 수, HPA가 소형 LLM 처리량을 얼마나 바꾸는가 | 측정 완료(로컬 kind) · CPU limit 1에서 스레드가 한도를 넘으면 처리량 하락(스레드 1→8: 28.16 → 7.10 tokens/s) · EKS 경로(ECR·eksctl·OIDC)는 작성만 하고 실행하지 않음 |
-| [assembly-rag-ci](https://github.com/parksungyun0411/assembly-rag-ci) | 바뀐 문서만 갱신한 검색 색인이 전체 재구축과 같은가, 평가 게이트는 망가진 변경을 얼마나 잡는가 | 측정 완료(로컬 CPU) · 국회 의안 표본 737건, 87일 재생 동안 매일 일치 · 변경 반영을 빼면 낡은 문서 52.2% · 심은 회귀 10개 중 5개 검출, 같은 커밋 20회 오탐 0 · 매일·매주 자동 갱신은 꺼 둠 |
+| [assembly-rag-ci](https://github.com/parksungyun0411/assembly-rag-ci) | 바뀐 문서만 갱신한 검색 색인이 전체 재구축과 같은가, 평가 게이트는 망가진 변경을 얼마나 잡는가 | 측정 완료(로컬 CPU) · 국회 의안 표본 737건, 날짜로 되짚은 87일 재생에서 매일 일치 · 변경 반영을 빼면 낡은 문서 52.2% · 일부러 망가뜨린 변경 10개 중 5개 검출, 같은 커밋 20회 오탐 0 · 매일·매주 자동 갱신은 꺼 둠 |
 | [ko-char-throughput](https://github.com/parksungyun0411/ko-char-throughput) | 처리량을 토큰이 아니라 한국어 글자로 재면 모델 순위가 바뀌는가 | 모델 3종 측정 완료(T4) · RAG형 동시성 4·16·64에서 Qwen3-4B는 Midm-2.0-Mini의 tokens/s 1.02~1.04배, 글자/s 0.66~0.68배 · 7~8B 2종은 토큰 수만 셈 |
-| [kr-ownership-graphrag](https://github.com/parksungyun0411/kr-ownership-graphrag) | 기업집단 지분 질문에 그래프 검색, LLM 추출 그래프, vanilla RAG, Text2Cypher는 얼마나 맞히는가 (진행 중) | 네 방식 비교는 공정거래위원회 API를 아직 쓸 수 없어 결과 없음 · Qwen3-4B로 뽑은 지분 관계는 DART 대조 재현율 81.8%, 정밀도 36.0% |
+| [kr-ownership-graphrag](https://github.com/parksungyun0411/kr-ownership-graphrag) | 기업집단 지분 질문에 그래프 검색, LLM 추출 그래프, vanilla RAG, Text2Cypher는 얼마나 맞히는가 (진행 중) | 네 방식 비교는 공정거래위원회 API가 활용신청 전이라 결과 없음 · Qwen3-4B로 뽑은 지분 관계는 DART 대조 재현율 81.8%, 정밀도 36.0% |
 
 ## 📚 학부 프로젝트
 
