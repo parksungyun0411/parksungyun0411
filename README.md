@@ -114,8 +114,8 @@ AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 �
 | [assembly-rag-ci](https://github.com/parksungyun0411/assembly-rag-ci) | 바뀐 문서만 갱신한 검색 색인이 전체 재구축과 같은가, 평가 게이트는 망가진 변경을 얼마나 잡는가 | 일부러 망가뜨린 변경 10개 중 골든셋 v1로 5개, v2로 7개 검출 (로컬과 GitHub 러너가 같음) |
 | [ko-char-throughput](https://github.com/parksungyun0411/ko-char-throughput) | 처리량을 토큰이 아니라 한국어 글자로 바꾸면 모델 비교가 얼마나 달라지는가 | tokens/s가 거의 같은 두 모델의 글자/s 차이가 민원 답변 비율로 환산하면 약 1.5배, 실제 생성 글자로 세면 1.10~1.17배 (RAG형, T4 한 장) |
 | [kr-ownership-graphrag](https://github.com/parksungyun0411/kr-ownership-graphrag) | 기업집단 지분 질문에 그래프 검색, LLM 추출 그래프, vanilla RAG, Text2Cypher는 얼마나 맞히는가 | 60문항 정확도 그래프 검색 86.7%, LLM 추출 그래프 25.0%, vanilla RAG 33.3%(답 형식을 고친 뒤 다시 잰 값), Text2Cypher 30.0%. 그래프 검색과 Text2Cypher는 정답을 만든 그래프를 조회함 |
-| [reshi](https://github.com/parksungyun0411/reshi) | 일본 여행 영수증을 품목별로 정리하고 일행과 정산하는 PWA | 테스트 279개 (실제 영수증 인식률은 아직 재지 않음) |
-| [service-factory](https://github.com/parksungyun0411/service-factory) | 만들기 전에 수요부터 재 보려고 만든 랜딩 페이지와 브라우저 도구 5개 ([데모](https://parksungyun0411.github.io/service-factory/)) | 테스트 170개 (정적 페이지만 배포, AI 점검과 수요 측정은 아직) |
+| [reshi](https://github.com/parksungyun0411/reshi) | 일본 여행 영수증을 품목별로 정리하고 일행과 정산하는 PWA | 테스트 288개 (실제 영수증 인식률은 아직 재지 않음) |
+| [service-factory](https://github.com/parksungyun0411/service-factory) | 만들기 전에 수요부터 재 보려고 만든 랜딩 페이지와 브라우저 도구 5개 ([데모](https://parksungyun0411.github.io/service-factory/)) | 테스트 173개 (정적 페이지만 배포, AI 점검과 수요 측정은 아직) |
 
 ### 작은 게임
 
@@ -134,7 +134,7 @@ AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 �
 | --- | :---: | --- |
 | 2025.09 – 2025.12 | 졸업 프로젝트 | [제주어 다중감정분류 · 라벨링 자동화와 누수 재검증](https://github.com/parksungyun0411/jeju-emotion-analysis): 4인 팀, 기술 파트(GPT-4o 라벨링 자동화, 인코더 앙상블) 담당. 졸업 후 재검증으로 분할 누수를 찾아 문장 단위로 재평가(앙상블 macro-F1 0.84 → 0.52) |
 | 2024.03 – 2024.05 | 네트워크 프로그래밍 | [라이어 게임 · Java 소켓 멀티플레이어](https://github.com/parksungyun0411/liar-game): 3인 팀, 서버 멀티스레드·게임 로직 담당 |
-| 2020 – 2025 | 여러 과목 | [학부 과제 코드 모음](https://github.com/parksungyun0411/university-coursework): 자료구조·알고리즘·DB 내부 구조·시스템 프로그래밍·통계전산·회귀·비모수·다변량. 과제와 별개로 2026년에 새로 만든 [B+Tree 저장 엔진](https://github.com/parksungyun0411/university-coursework/tree/main/2-2-database-advanced)(C++17, WAL 복구·동시성, 테스트 33개 항목)도 있음 |
+| 2020 – 2025 | 여러 과목 | [학부 과제 코드 모음](https://github.com/parksungyun0411/university-coursework): 자료구조·알고리즘·DB 내부 구조·시스템 프로그래밍·통계전산·회귀·비모수·다변량. 과제와 별개로 2026년에 새로 만든 [B+Tree 저장 엔진](https://github.com/parksungyun0411/university-coursework/tree/main/2-2-database-advanced)(C++17, WAL 복구·동시성, 테스트 34개 항목)도 있음 |
 
 ## 학력
 
