@@ -112,10 +112,10 @@ AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 �
 | [jeju-emotion-lora](https://github.com/parksungyun0411/jeju-emotion-lora) | LoRA 소형 LLM이 문장 단위로 다시 나눈 분할에서 인코더 앙상블을 따라잡는가 | macro-F1 LoRA 0.530, 앙상블 0.519 (차이의 95% 구간이 0을 포함) |
 | [cpu-sllm-k8s](https://github.com/parksungyun0411/cpu-sllm-k8s) | GPU 없는 노드에서 CPU limit, 스레드 수, HPA가 소형 LLM 처리량을 얼마나 바꾸는가 | CPU limit 1에서 스레드 1 → 8개: 28.16 → 7.10 tokens/s (로컬 kind) |
 | [assembly-rag-ci](https://github.com/parksungyun0411/assembly-rag-ci) | 바뀐 문서만 갱신한 검색 색인이 전체 재구축과 같은가, 평가 게이트는 망가진 변경을 얼마나 잡는가 | 일부러 망가뜨린 변경 10개 중 5개 검출 |
-| [ko-char-throughput](https://github.com/parksungyun0411/ko-char-throughput) | 처리량을 토큰이 아니라 한국어 글자로 재면 모델 비교가 얼마나 달라지는가 | tokens/s가 거의 같은 두 모델의 글자/s가 약 1.5배 차이 (RAG형, T4) |
+| [ko-char-throughput](https://github.com/parksungyun0411/ko-char-throughput) | 처리량을 토큰이 아니라 한국어 글자로 재면 모델 비교가 얼마나 달라지는가 | tokens/s가 거의 같은 두 모델의 글자/s가 약 1.5배 차이 (RAG형, T4 한 장) |
 | [kr-ownership-graphrag](https://github.com/parksungyun0411/kr-ownership-graphrag) | 기업집단 지분 질문에 그래프 검색, LLM 추출 그래프, vanilla RAG, Text2Cypher는 얼마나 맞히는가 (진행 중) | LLM이 뽑은 지분 관계의 DART 대조 재현율 81.8%, 정밀도 36.0% (네 방식 비교 결과는 아직 없음) |
-| [reshi](https://github.com/parksungyun0411/reshi) | 일본 여행 영수증을 품목별로 정리하고 일행과 정산하는 PWA | 테스트 266개 (실제 영수증 인식률은 아직 재지 않음) |
-| [service-factory](https://github.com/parksungyun0411/service-factory) | 만들기 전에 수요부터 재 보려고 만든 랜딩 페이지와 브라우저 도구 5개 ([데모](https://parksungyun0411.github.io/service-factory/)) | 테스트 128개 (정적 페이지만 배포, AI 점검과 수요 측정은 아직) |
+| [reshi](https://github.com/parksungyun0411/reshi) | 일본 여행 영수증을 품목별로 정리하고 일행과 정산하는 PWA | 테스트 275개 (실제 영수증 인식률은 아직 재지 않음) |
+| [service-factory](https://github.com/parksungyun0411/service-factory) | 만들기 전에 수요부터 재 보려고 만든 랜딩 페이지와 브라우저 도구 5개 ([데모](https://parksungyun0411.github.io/service-factory/)) | 테스트 142개 (정적 페이지만 배포, AI 점검과 수요 측정은 아직) |
 
 ## 📚 학부 프로젝트
 
