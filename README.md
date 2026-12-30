@@ -106,15 +106,15 @@ AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 �
 | [rag-eval-harness](https://github.com/parksungyun0411/rag-eval-harness) | 리더보드 순위를 몇 문항부터 믿을 수 있는가 | 300문항을 다시 뽑아도 1위가 유지될 확률 0.744 |
 | [airgap-egress-audit](https://github.com/parksungyun0411/airgap-egress-audit) | 폐쇄망에 반입한 LLM·RAG 스택이 밖으로 무엇을 보내려 하는가 | 게이트 실패 6개 항목 → 0건 (로컬 kind) |
 | [k-mcp-qa](https://github.com/parksungyun0411/k-mcp-qa) | 공공데이터 MCP 서버 10개를 같은 시험으로 돌리면 무엇이 보이는가 | 관찰 유형 20종 중 서버 코드에서 9종 관찰 |
-| [ko-judge-lora](https://github.com/parksungyun0411/ko-judge-lora) | 사람 점수로 학습한 소형 평가자가 사람과 얼마나 맞는가 | 31개 모델 순위 Kendall τ 0.874 |
+| [ko-judge-lora](https://github.com/parksungyun0411/ko-judge-lora) | 사람 점수로 학습한 소형 평가자가 사람과 얼마나 맞는가 | 31개 모델 순위 Kendall τ 0.874 (질문 부트스트랩 95% 구간 0.832~0.896) |
 | [minwon-rag](https://github.com/parksungyun0411/minwon-rag) | 시민이 실제로 쓴 민원 질의에서 BM25, dense, 하이브리드, 리랭커 검색은 얼마나 다른가 | hit@10이 7개 설정 모두 0.827~0.847 (질의 150건으로는 차이를 가려내지 못함) |
 | [vendor-check-agent](https://github.com/parksungyun0411/vendor-check-agent) | 공공 API가 실패할 때 에이전트는 고정 파이프라인보다 얼마나 더 복구하고 얼마나 조용히 틀리는가 (진행 중, 2026-10-27 시작) | 결과는 아직 없음 |
 | [jeju-emotion-lora](https://github.com/parksungyun0411/jeju-emotion-lora) | LoRA 소형 LLM이 문장 단위로 다시 나눈 분할에서 인코더 앙상블을 따라잡는가 | macro-F1 LoRA 0.530, 앙상블 0.519 (차이의 95% 구간이 0을 포함) |
 | [cpu-sllm-k8s](https://github.com/parksungyun0411/cpu-sllm-k8s) | GPU 없는 노드에서 CPU limit, 스레드 수, HPA가 소형 LLM 처리량을 얼마나 바꾸는가 | CPU limit 1에서 스레드 1 → 8개: 28.16 → 7.10 tokens/s (로컬 kind) |
 | [assembly-rag-ci](https://github.com/parksungyun0411/assembly-rag-ci) | 바뀐 문서만 갱신한 검색 색인이 전체 재구축과 같은가, 평가 게이트는 망가진 변경을 얼마나 잡는가 | 일부러 망가뜨린 변경 10개 중 골든셋 v1로 5개, v2로 7개 검출 (로컬과 GitHub 러너가 같음) |
-| [ko-char-throughput](https://github.com/parksungyun0411/ko-char-throughput) | 처리량을 토큰이 아니라 한국어 글자로 재면 모델 비교가 얼마나 달라지는가 | tokens/s가 거의 같은 두 모델의 글자/s가 약 1.5배 차이 (RAG형, T4 한 장) |
+| [ko-char-throughput](https://github.com/parksungyun0411/ko-char-throughput) | 처리량을 토큰이 아니라 한국어 글자로 바꾸면 모델 비교가 얼마나 달라지는가 | tokens/s가 거의 같은 두 모델의 글자/s 차이가 민원 답변 비율로 환산하면 약 1.5배, 실제 생성 글자로 세면 1.10~1.17배 (RAG형, T4 한 장) |
 | [kr-ownership-graphrag](https://github.com/parksungyun0411/kr-ownership-graphrag) | 기업집단 지분 질문에 그래프 검색, LLM 추출 그래프, vanilla RAG, Text2Cypher는 얼마나 맞히는가 | 60문항 정확도 그래프 검색 86.7%, LLM 추출 그래프 25.0%, vanilla RAG 33.3%(답 형식을 고친 뒤 다시 잰 값), Text2Cypher 30.0%. 그래프 검색과 Text2Cypher는 정답을 만든 그래프를 조회함 |
-| [reshi](https://github.com/parksungyun0411/reshi) | 일본 여행 영수증을 품목별로 정리하고 일행과 정산하는 PWA | 테스트 275개 (실제 영수증 인식률은 아직 재지 않음) |
+| [reshi](https://github.com/parksungyun0411/reshi) | 일본 여행 영수증을 품목별로 정리하고 일행과 정산하는 PWA | 테스트 276개 (실제 영수증 인식률은 아직 재지 않음) |
 | [service-factory](https://github.com/parksungyun0411/service-factory) | 만들기 전에 수요부터 재 보려고 만든 랜딩 페이지와 브라우저 도구 5개 ([데모](https://parksungyun0411.github.io/service-factory/)) | 테스트 158개 (정적 페이지만 배포, AI 점검과 수요 측정은 아직) |
 
 ### 작은 게임
