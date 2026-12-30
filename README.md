@@ -117,6 +117,17 @@ AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 �
 | [reshi](https://github.com/parksungyun0411/reshi) | 일본 여행 영수증을 품목별로 정리하고 일행과 정산하는 PWA | 테스트 275개 (실제 영수증 인식률은 아직 재지 않음) |
 | [service-factory](https://github.com/parksungyun0411/service-factory) | 만들기 전에 수요부터 재 보려고 만든 랜딩 페이지와 브라우저 도구 5개 ([데모](https://parksungyun0411.github.io/service-factory/)) | 테스트 142개 (정적 페이지만 배포, AI 점검과 수요 측정은 아직) |
 
+### 작은 게임
+
+설치 없이 브라우저에서 바로 하는 게임 4개입니다. 규칙과 확인한 범위는 각 저장소의 README에 있습니다.
+
+| 게임 | 내용 | 플레이 |
+| --- | --- | --- |
+| [늦게 온 편지](https://github.com/parksungyun0411/late-letters) | 편지 배달 순서만 골라 온 마을의 깃발을 하나로 맞추는 퍼즐 | [플레이](https://parksungyun0411.github.io/late-letters/) |
+| [말길](https://github.com/parksungyun0411/malgil) | 한글의 조합 원리가 그대로 이동 규칙이 되는 퍼즐 | [플레이](https://parksungyun0411.github.io/malgil/) |
+| [시선보다 먼저](https://github.com/parksungyun0411/rerank-rush) | 시선이 닿기 전에 좋은 글을 위로 올리며 검색 평가 지표 nDCG를 알게 되는 게임 | [플레이](https://parksungyun0411.github.io/rerank-rush/) |
+| [되돌리기만](https://github.com/parksungyun0411/only-undo) | GAME OVER에서 시작해 되돌리기만으로 이기는 퍼즐 | [플레이](https://parksungyun0411.github.io/only-undo/) |
+
 ## 📚 학부 프로젝트
 
 | 기간 | 과목 | 프로젝트 |
