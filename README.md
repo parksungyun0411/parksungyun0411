@@ -115,7 +115,7 @@ AI 해커톤 플랫폼의 평가 기능을 기획서부터 구현까지 맡아 �
 | [ko-char-throughput](https://github.com/parksungyun0411/ko-char-throughput) | 처리량을 토큰이 아니라 한국어 글자로 재면 모델 비교가 얼마나 달라지는가 | tokens/s가 거의 같은 두 모델의 글자/s가 약 1.5배 차이 (RAG형, T4 한 장) |
 | [kr-ownership-graphrag](https://github.com/parksungyun0411/kr-ownership-graphrag) | 기업집단 지분 질문에 그래프 검색, LLM 추출 그래프, vanilla RAG, Text2Cypher는 얼마나 맞히는가 | 60문항 정확도 그래프 검색 86.7%, LLM 추출 그래프 25.0%, vanilla RAG 33.3%(답 형식을 고친 뒤 다시 잰 값), Text2Cypher 30.0%. 그래프 검색과 Text2Cypher는 정답을 만든 그래프를 조회함 |
 | [reshi](https://github.com/parksungyun0411/reshi) | 일본 여행 영수증을 품목별로 정리하고 일행과 정산하는 PWA | 테스트 275개 (실제 영수증 인식률은 아직 재지 않음) |
-| [service-factory](https://github.com/parksungyun0411/service-factory) | 만들기 전에 수요부터 재 보려고 만든 랜딩 페이지와 브라우저 도구 5개 ([데모](https://parksungyun0411.github.io/service-factory/)) | 테스트 142개 (정적 페이지만 배포, AI 점검과 수요 측정은 아직) |
+| [service-factory](https://github.com/parksungyun0411/service-factory) | 만들기 전에 수요부터 재 보려고 만든 랜딩 페이지와 브라우저 도구 5개 ([데모](https://parksungyun0411.github.io/service-factory/)) | 테스트 158개 (정적 페이지만 배포, AI 점검과 수요 측정은 아직) |
 
 ### 작은 게임
 
